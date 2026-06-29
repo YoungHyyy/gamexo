@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">gamecaro</string>
+
+    <string name="mode_pvp">Đấu với người</string>
+    <string name="mode_pvai">Đấu với máy</string>
+    <string name="history_button">📋 Lịch sử ván đấu</string>
+
+    <string name="turn_format">Lượt của: %1$s</string>
+    <string name="win_format">Người chơi %1$s đã thắng!</string>
+    <string name="draw_message">Hòa! Bàn cờ đã đầy.</string>
+    <string name="game_over_title">Kết thúc ván đấu</string>
+    <string name="play_again">Chơi lại</string>
+
+    <string name="score_x_format">X thắng: %1$d</string>
+    <string name="score_o_format">O thắng: %1$d</string>
+
+    <string name="your_turn">Lượt của bạn (X)</string>
+    <string name="ai_thinking">Máy đang suy nghĩ…</string>
+    <string name="you_win">Bạn đã thắng máy! 🎉</string>
+    <string name="you_lose">Máy đã thắng, chơi lại nhé!</string>
+    <string name="score_you_format">Bạn thắng: %1$d</string>
+    <string name="score_ai_format">Máy thắng: %1$d</string>
+</resources>

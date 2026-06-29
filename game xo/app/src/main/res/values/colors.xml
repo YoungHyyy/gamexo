@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nền tổng thể -->
+    <color name="bg_main">#0F0E17</color>
+    <color name="bg_surface">#1A1A2E</color>
+    <color name="bg_card">#16213E</color>
+
+    <!-- Quân X – san hô đỏ -->
+    <color name="color_x">#FF6B6B</color>
+    <color name="color_x_dim">#4DFF6B6B</color>
+
+    <!-- Quân O – xanh teal -->
+    <color name="color_o">#4ECDC4</color>
+    <color name="color_o_dim">#4D4ECDC4</color>
+
+    <!-- Lưới bàn cờ và highlight thắng -->
+    <color name="grid_line">#2A2A4A</color>
+    <color name="win_highlight">#33FFD700</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFE</color>
+    <color name="text_secondary">#A7A9BE</color>
+    <color name="text_muted">#4A4A6A</color>
+
+    <!-- Nút -->
+    <color name="btn_pvp">#FF6B6B</color>
+    <color name="btn_pvai">#4ECDC4</color>
+    <color name="btn_history">#2A2A4A</color>
+    <color name="btn_restart">#2A2A4A</color>
+</resources>

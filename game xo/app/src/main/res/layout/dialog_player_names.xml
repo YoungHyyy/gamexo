@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/bg_card">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nhập tên người chơi"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Người chơi X -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Người chơi X"
+        android:textSize="12sp"
+        android:textColor="@color/color_x"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etPlayerX"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Tên người chơi X"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:background="@color/bg_surface"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:inputType="textPersonName"
+        android:maxLength="12"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Người chơi O -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Người chơi O"
+        android:textSize="12sp"
+        android:textColor="@color/color_o"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etPlayerO"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Tên người chơi O"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:background="@color/bg_surface"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:inputType="textPersonName"
+        android:maxLength="12" />
+
+</LinearLayout>
